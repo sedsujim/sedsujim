@@ -51,5 +51,5 @@ Maracaibo, Venezuela 🇻🇪 · [Portfolio](https://sebastian-portfolio-umber.v
 ---
 
 <div align="center">
-  <sub>Discord: <b>sedsuu</b> · <a href="https://guns.lol/sedsuu">guns.lol/sedsuu</a></sub>
+  <sub>Discord: <b>sedsuu</b> · <a href="https://sebastian-portfolio-umber.vercel.app/">portfolio</a></sub>
 </div>
