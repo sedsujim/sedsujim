@@ -4,7 +4,7 @@
 
 **Software Developer · Robotics Programmer · Systems Tinkerer**
 
-Maracaibo, Venezuela 🇻🇪 · [Portfolio](https://sedsujim.github.io/clt/)
+Maracaibo, Venezuela 🇻🇪 · [Portfolio](https://sedsujim.github.io/sebastian-portfolio/)
 
 </div>
 
@@ -12,9 +12,9 @@ Maracaibo, Venezuela 🇻🇪 · [Portfolio](https://sedsujim.github.io/clt/)
 
 ### 👨‍💻 Sobre mí
 
-- **Robótica competitiva:** Programador en el equipo de FIRST Tech Challenge **Electrosharks #21544** (autonomous Mecanum routines, control de hardware REV, Pedro Pathing y mantenimiento de [electrosharks.com](https://electrosharks.com)).
-- **Desarrollo & Modding:** Construcción de aplicaciones de escritorio, mods en C++ (Geode SDK), utilidades de optimización para Windows/Linux y prototipos web interactivos.
-- **Sistemas & Hardware:** Usuario de **Arch Linux** / CachyOS (KDE Plasma & Hyprland), entusiasta de servidores caseros en Ubuntu Server, microcontroladores (Arduino / micro:bit) y arquitectura de hardware.
+- **Robótica competitiva:** Programador en el equipo de FIRST Tech Challenge **Electrosharks #21544** (rutinas autónomas Mecanum, control de hardware REV, Pedro Pathing y web del equipo en [Electrosharks](https://electrosharks.github.io/ElectrosharkWebsite/)).
+- **Desarrollo, Sistemas & Homebrew:** Creador de **[PSCordia](https://github.com/sedsujim/PSCordia)** (cliente nativo de Discord en C/C++17 para PlayStation 4 con daemon en segundo plano para voz DAVE E2EE, Watch Stream y Rich Presence universal), **[micatalogo.info](https://micatalogo.info)**, mods en C++ (Geode SDK) y utilidades de sistema.
+- **Entorno & Hardware:** Usuario de **CachyOS** (KDE Plasma & Hyprland), entusiasta de servidores caseros en Ubuntu Server, microcontroladores (Arduino / micro:bit) y arquitectura de hardware.
 
 ---
 
@@ -22,17 +22,20 @@ Maracaibo, Venezuela 🇻🇪 · [Portfolio](https://sedsujim.github.io/clt/)
 
 | Área | Tecnologías |
 | :--- | :--- |
-| **Lenguajes** | Python, Java, C++, JavaScript / TypeScript, Lua, Bash, PowerShell |
-| **Web & UI** | HTML5, CSS3, React, GSAP, PySide6, Tkinter |
+| **Lenguajes** | Python, Java, C / C++17, JavaScript / TypeScript, Lua, Bash, PowerShell |
+| **Web & UI** | HTML5, CSS3, React, GSAP, SDL2, PySide6, Tkinter |
 | **Robótica & Embebidos** | FTC SDK (OnBotJava), Pedro Pathing, Arduino, micro:bit |
-| **Entorno & OS** | Arch Linux, Hyprland, VS Code, Git, Android Studio |
+| **Sistemas & Homebrew** | OpenOrbis / PacBrew (PS4), FFmpeg, VoIP (`libopus` / DAVE E2EE), GitHub Actions |
+| **Entorno & OS** | CachyOS, Hyprland, KDE Plasma, Docker, VS Code, Git, Android Studio |
 
 ---
 
 ### 🚀 Proyectos Destacados
 
-- **[CLT Software Suite](https://sedsujim.github.io/clt/)** — Portafolio y herramientas de sistema como *CLT Optimizer Lite*, *Moonlight Monitor* y *CMCLauncher*.
-- **Electrosharks #21544** — Código de navegación autónoma y sitio web oficial del equipo FTC.
+- **[PSCordia](https://github.com/sedsujim/PSCordia)** — Cliente nativo de Discord en C/C++17 para PlayStation 4 (GoldHEN) con daemon en segundo plano para llamadas de voz DAVE E2EE jugando, Watch Stream 720p30, Stage Grid 1080p y Rich Presence universal.
+- **[micatalogo.info](https://micatalogo.info)** — Plataforma web en producción para creación y gestión de catálogos digitales.
+- **[CLT Software Suite](https://sedsujim.github.io/clt/)** — Herramientas de sistema y utilidades como *CLT Optimizer Lite*, *Moonlight Monitor* y *CMCLauncher*.
+- **Electrosharks #21544** — Navegación autónoma con odometría y sitio web oficial del equipo FTC.
 - **Geode SDK Mods** — Extensiones y menús personalizados en C++ para Geometry Dash.
 - **Home Lab & NAS** — Servidor headless en Ubuntu Server para almacenamiento local y hosting de instancias de Minecraft.
 
