@@ -4,52 +4,47 @@
 
 **Software Developer · Robotics Programmer · Systems Tinkerer**
 
-Maracaibo, Venezuela 🇻🇪 · [Portfolio](https://sebastian-portfolio-umber.vercel.app/)
+Maracaibo, Venezuela · [Portfolio](https://sebastian-portfolio-umber.vercel.app/)
 
 </div>
 
 ---
 
-### 👨‍💻 Sobre mí
+### About
 
-- **Robótica competitiva:** Programador en el equipo de FIRST Tech Challenge **Electrosharks #21544** (rutinas autónomas Mecanum, control de hardware REV, Pedro Pathing y web del equipo en [Electrosharks](https://electrosharks.github.io/ElectrosharkWebsite/)).
-- **Desarrollo, Sistemas & Homebrew:** Creador de **[PSCordia](https://github.com/sedsujim/PSCordia)** (cliente nativo de Discord en C/C++17 para PlayStation 4 con daemon en segundo plano para voz DAVE E2EE, Watch Stream y Rich Presence universal), **[micatalogo.info](https://micatalogo.info)**, mods en C++ (Geode SDK) y utilidades de sistema.
-- **Entorno & Hardware:** Usuario de **CachyOS** (KDE Plasma & Hyprland), entusiasta de servidores caseros en Ubuntu Server, microcontroladores (Arduino / micro:bit) y arquitectura de hardware.
+- **Robotics:** Programmer for FTC team **Electrosharks #21544** — Mecanum autonomous, Pedro Pathing, REV hardware, and [team website](https://electrosharks.github.io/ElectrosharkWebsite/).
+- **Systems & Homebrew:** Creator of **[PSCordia](https://github.com/sedsujim/PSCordia)** (native C/C++17 Discord client for PS4), **[micatalogo.info](https://micatalogo.info)**, C++ Geode SDK mods, and system utilities.
+- **Setup:** Daily driving **CachyOS** (Hyprland / KDE Plasma), running an Ubuntu Server home lab, and tinkering with Arduino / micro:bit.
 
 ---
 
-### 🛠️ Stack & Herramientas
+### Stack
 
-| Área | Tecnologías |
+| Area | Tech |
 | :--- | :--- |
-| **Lenguajes** | Python, Java, C / C++17, JavaScript / TypeScript, Lua, Bash, PowerShell |
-| **Web & UI** | HTML5, CSS3, React, GSAP, SDL2, PySide6, Tkinter |
-| **Robótica & Embebidos** | FTC SDK (OnBotJava), Pedro Pathing, Arduino, micro:bit |
-| **Sistemas & Homebrew** | OpenOrbis / PacBrew (PS4), FFmpeg, VoIP (`libopus` / DAVE E2EE), GitHub Actions |
-| **Entorno & OS** | CachyOS, Hyprland, KDE Plasma, Docker, VS Code, Git, Android Studio |
+| **Languages** | C / C++17, Python, Java, JS / TS, Lua, Bash, PowerShell |
+| **Web & UI** | React, HTML5, CSS3, GSAP, SDL2, PySide6, Tkinter |
+| **Robotics & Embedded** | FTC SDK, Pedro Pathing, Arduino, micro:bit |
+| **Systems & Homebrew** | OpenOrbis / PacBrew (PS4), FFmpeg, `libopus` / DAVE E2EE, GitHub Actions |
+| **Environment** | CachyOS, Hyprland, KDE Plasma, Docker, Git, VS Code |
 
 ---
 
-### 🚀 Proyectos Destacados
+### Projects
 
-- **[PSCordia](https://github.com/sedsujim/PSCordia)** — Cliente nativo de Discord en C/C++17 para PlayStation 4 (GoldHEN) con daemon en segundo plano para llamadas de voz DAVE E2EE jugando, Watch Stream 720p30, Stage Grid 1080p y Rich Presence universal.
-- **[micatalogo.info](https://micatalogo.info)** — Plataforma web en producción para creación y gestión de catálogos digitales.
-- **[CLT Software Suite](https://sedsujim.github.io/clt/)** — Herramientas de sistema y utilidades como *CLT Optimizer Lite*, *Moonlight Monitor* y *CMCLauncher*.
-- **Electrosharks #21544** — Navegación autónoma con odometría y sitio web oficial del equipo FTC.
-- **Geode SDK Mods** — Extensiones y menús personalizados en C++ para Geometry Dash.
-- **Home Lab & NAS** — Servidor headless en Ubuntu Server para almacenamiento local y hosting de instancias de Minecraft.
-
----
-
-### 📊 Estadísticas
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sedsujim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedsujim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
+- **[PSCordia](https://github.com/sedsujim/PSCordia)** — Native C/C++17 Discord client for PS4 (GoldHEN) with background DAVE E2EE voice daemon, 720p30 Watch Stream, and universal Rich Presence.
+- **[micatalogo.info](https://micatalogo.info)** — Production web platform for building and managing digital catalogs.
+- **[CLT Software Suite](https://sedsujim.github.io/clt/)** — System utilities and launchers (*CLT Optimizer Lite*, *Moonlight Monitor*, *CMCLauncher*).
+- **Electrosharks #21544** — Autonomous odometry navigation and official FTC team site.
 
 ---
 
 <div align="center">
-  <sub>Discord: <b>sedsujim_</b> · <a href="https://sebastian-portfolio-umber.vercel.app/">portfolio</a></sub>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=sedsujim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedsujim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
+
+<br />
+
+<div align="center">
+  <sub>Discord: <b>sedsujim_</b> · <a href="
