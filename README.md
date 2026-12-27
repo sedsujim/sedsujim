@@ -14,7 +14,7 @@ Maracaibo, Venezuela · [Portfolio](https://sebastian-portfolio-umber.vercel.app
 
 - **Robotics:** Programmer for FTC team **Electrosharks #21544** — Mecanum autonomous, Pedro Pathing, REV hardware, and [team website](https://electrosharks.github.io/ElectrosharkWebsite/).
 - **Systems & Homebrew:** Creator of **[PSCordia](https://github.com/sedsujim/PSCordia)** (native C/C++17 Discord client for PS4), **[micatalogo.info](https://micatalogo.info)**, C++ Geode SDK mods, and system utilities.
-- **Setup:** Daily driving **CachyOS** (Hyprland / KDE Plasma), running an Ubuntu Server home lab, and tinkering with Arduino / micro:bit.
+- **Setup:** Currently coding on **Windows 10**, with experience in Linux (**CachyOS**) and hardware tinkering with Arduino / micro:bit.
 
 ---
 
@@ -26,7 +26,7 @@ Maracaibo, Venezuela · [Portfolio](https://sebastian-portfolio-umber.vercel.app
 | **Web & UI** | React, HTML5, CSS3, GSAP, SDL2, PySide6, Tkinter |
 | **Robotics & Embedded** | FTC SDK, Pedro Pathing, Arduino, micro:bit |
 | **Systems & Homebrew** | OpenOrbis / PacBrew (PS4), FFmpeg, `libopus` / DAVE E2EE, GitHub Actions |
-| **Environment** | CachyOS, Hyprland, KDE Plasma, Docker, Git, VS Code |
+| **Environment** | Windows 10, CachyOS, Docker, Git, VS Code |
 
 ---
 
@@ -36,18 +36,17 @@ Maracaibo, Venezuela · [Portfolio](https://sebastian-portfolio-umber.vercel.app
 - **[micatalogo.info](https://micatalogo.info)** — Production web platform for building and managing digital catalogs.
 - **[CLT Software Suite](https://sedsujim.github.io/clt/)** — System utilities and launchers (*CLT Optimizer Lite*, *Moonlight Monitor*, *CMCLauncher*).
 - **Electrosharks #21544** — Autonomous odometry navigation and official FTC team site.
+- **Geode SDK Mods** — Custom C++ extensions and menus for Geometry Dash.
 
 ---
 
 <div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=sedsujim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedsujim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=sedsujim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedsujim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <sub>Discord: <b>sedsujim_</b> · <a href="
+  <sub>Discord: <b>sedsujim_</b> · <a href="https://sebastian-portfolio-umber.vercel.app/">portfolio</a></sub>
+</div>
