@@ -40,8 +40,11 @@ Maracaibo, Venezuela · [Portfolio](https://sebastian-portfolio-umber.vercel.app
 ---
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=sedsujim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedsujim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=sedsujim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sedsujim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+
 </div>
 
 <br />
