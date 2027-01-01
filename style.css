@@ -1,0 +1,246 @@
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-bright: #ffffff;
+    --text-soft: rgba(255, 255, 255, 0.65);
+    --accent: #1e3a8a;
+    --accent-bright: #3b82f6;
+    --blur: 30px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    color: var(--text-bright);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+.desktop-wallpaper {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+                url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.shell-container {
+    max-width: 680px;
+    width: 90%;
+    margin: 80px auto 40px;
+}
+
+/* Sección de Perfil y Bio */
+.profile-header { text-align: center; margin-bottom: 40px; }
+
+.profile-container {
+    width: 110px; height: 110px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--glass-border);
+}
+
+.profile-pic { width: 100%; height: 100%; object-fit: cover; }
+
+.tagline { color: var(--text-soft); margin-top: 5px; font-weight: 300; }
+
+.bio-box {
+    margin-top: 25px;
+    padding: 20px !important;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.bio-box p a {
+    color: var(--text-bright);
+    text-decoration-color: var(--accent-bright);
+    transition: color 0.2s;
+}
+
+.bio-box p a:hover {
+    color: var(--accent-bright);
+}
+
+/* Grupos Vidrificados */
+.glass-group {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--blur));
+    -webkit-backdrop-filter: blur(var(--blur));
+    border: 1px solid var(--glass-border);
+    border-radius: 28px;
+    padding: 24px;
+    margin-bottom: 24px;
+    transform: translateZ(0);
+}
+
+.group-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--text-soft);
+    margin-bottom: 20px;
+}
+
+/* Tecnologías */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 20px 12px;
+}
+
+@media (max-width: 560px) {
+    .tech-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.tech-grid a {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tech-grid i {
+    font-size: 2.5rem;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.tech-grid img.tech-icon-svg {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.tech-grid a:hover i,
+.tech-grid a:hover img.tech-icon-svg {
+    transform: scale(1.1);
+}
+
+/* Visibilidad en fondo oscuro */
+.devicon-bash-plain,
+.devicon-github-original {
+    color: #ffffff !important;
+}
+
+.devicon-lua-plain {
+    color: #60a5fa !important;
+}
+
+.devicon-powershell-plain {
+    color: #5391fe !important;
+}
+
+/* Proyectos y Logros */
+.project-list { display: flex; flex-direction: column; gap: 10px; }
+
+.project-item {
+    padding: 18px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.03);
+    transition: background 0.2s, transform 0.2s ease-in-out;
+}
+
+.project-item:hover { background: rgba(255, 255, 255, 0.06); }
+.project-item h3 { color: var(--accent-bright); font-size: 1.05rem; margin-bottom: 5px; }
+.project-item p { color: var(--text-soft); font-size: 0.9rem; line-height: 1.45; }
+
+.suite-link {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.suite-link:hover {
+    text-decoration: underline;
+}
+
+.project-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.project-link:hover .project-item {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-3px);
+}
+
+/* Apps de la Suite */
+.app-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+
+.app-list a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 12px;
+    color: inherit;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.app-list a:hover { background: rgba(255, 255, 255, 0.08); }
+.app-list img { width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0; }
+.app-list span { color: var(--text-soft); font-size: 0.85rem; }
+.app-list strong { display: block; color: var(--text-bright); font-size: 0.95rem; }
+
+/* Botones de contacto */
+.contact-pill {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.contact-pill a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    padding: 10px 25px;
+    border-radius: 50px;
+    color: var(--text-bright);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.contact-pill a i {
+    font-size: 1.05rem;
+}
+
+.contact-pill a:hover {
+    background: var(--accent);
+    border-color: var(--accent-bright);
+    transform: translateY(-2px);
+}
+
+/* Dock */
+.dock-container { padding: 40px; display: flex; justify-content: center; }
+
+.dock {
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 8px 25px;
+    border-radius: 18px;
+    border: 1px solid var(--glass-border);
+    font-size: 0.75rem;
+    color: var(--text-soft);
+    text-align: center;
+}
